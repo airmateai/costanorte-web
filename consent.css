@@ -1,0 +1,6 @@
+#cn-cookies{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#14232b;color:#fff;
+border-radius:12px;padding:16px 18px;font:14px/1.5 system-ui,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+#cn-cookies p{margin:0 0 12px}#cn-cookies a{color:#8fd6dc}
+#cn-cookies div{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+#cn-cookies button{font:600 14px system-ui,sans-serif;border-radius:8px;padding:9px 16px;cursor:pointer;border:1px solid #fff;background:transparent;color:#fff}
+#cn-cookies button[data-v=si]{background:#fff;color:#14232b}

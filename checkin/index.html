@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta content="noindex" name="robots"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Check-in online · Apartamentos Costa Norte</title>
+<meta content="Check-in online de los apartamentos Costa Norte: deja los datos de los huéspedes antes de llegar." name="description"/>
+<link href="../img/logo-negro.png" rel="icon"/>
+
+
+<link href="/fuentes/fuentes.css?v=99707600" rel="stylesheet"/>
+<link href="../web.css?v=290aeb8d" rel="stylesheet"/>
+<script>document.documentElement.classList.add('js')</script>
+<!--idiomas-->
+<link href="https://www.escueladesurfcostanorte.com/checkin/" hreflang="es" rel="alternate"/>
+<link href="https://www.escueladesurfcostanorte.com/checkin/" hreflang="x-default" rel="alternate"/>
+<link href="https://www.escueladesurfcostanorte.com/en/checkin/" hreflang="en" rel="alternate"/>
+<link href="https://www.escueladesurfcostanorte.com/fr/checkin/" hreflang="fr" rel="alternate"/>
+<link href="https://www.escueladesurfcostanorte.com/de/checkin/" hreflang="de" rel="alternate"/>
+<link href="https://www.escueladesurfcostanorte.com/it/checkin/" hreflang="it" rel="alternate"/>
+<link href="https://www.escueladesurfcostanorte.com/nl/checkin/" hreflang="nl" rel="alternate"/>
+<link href="https://www.escueladesurfcostanorte.com/ar/checkin/" hreflang="ar" rel="alternate"/>
+<!--/idiomas--></head>
+<body>
+<header class="nav">
+<div class="container">
+<a aria-label="Costa Norte, inicio" class="nav__logo" href="../"><img alt="Costa Norte Surf Center" height="329" src="../img/logo-blanco.png" width="400"/></a>
+<button aria-controls="menu" aria-expanded="false" class="nav__menu" type="button">Menú</button>
+<nav aria-label="Principal">
+<ul id="menu">
+<li><a href="../#clases">Clases</a></li>
+<li><a href="../surf-camps/">Surf camps</a></li>
+<li><a href="../apartamentos/">Apartamentos</a></li>
+<li><a href="../#historia">Historia</a></li>
+<li><a href="../#visita">Contacto</a></li>
+</ul>
+<!--selector--><div class="idiomas" translate="no"><button aria-expanded="false" aria-label="Idioma / Language" class="idiomas__btn" type="button">ES</button><ul class="idiomas__lista"><li><a aria-current="true" href="../checkin/" hreflang="es" lang="es">Español</a></li><li><a href="../en/checkin/" hreflang="en" lang="en">English</a></li><li><a href="../fr/checkin/" hreflang="fr" lang="fr">Français</a></li><li><a href="../de/checkin/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../it/checkin/" hreflang="it" lang="it">Italiano</a></li><li><a href="../nl/checkin/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="../ar/checkin/" hreflang="ar" lang="ar">العربية</a></li></ul></div><!--/selector--></nav>
+<a class="btn btn--pri" href="../apartamentos/#buscar">Reservar</a>
+</div>
+</header>
+<main>
+<section aria-labelledby="h-sub" class="sub" style="min-height: 40svh">
+<div class="sub__img"><img alt="Check-in online · foto 1" height="1050" src="../img/apt/t36-1.jpg" width="1400"/></div>
+<div class="container sub__txt">
+<h1 id="h-sub">Check-in online</h1>
+<p>La ley nos pide los datos de los huéspedes mayores de edad. Déjalos aquí y a la llegada solo recoges las llaves.</p>
+</div>
+</section>
+<section aria-label="Datos de la reserva" class="on-paper">
+<div class="container formu">
+<form id="f-buscar" novalidate="">
+<div class="doble">
+<div class="campo"><label for="ci-cod">Código de reserva</label><input autocomplete="off" id="ci-cod" placeholder="CN-XXXXXX" required=""/></div>
+<div class="campo"><label for="ci-mail">Email de la reserva</label><input autocomplete="email" id="ci-mail" placeholder=" " required="" type="email"/></div>
+</div>
+<div class="acts" style="margin-top: var(--space-md)"><button class="btn btn--pri" type="submit">Buscar mi reserva</button></div>
+<p aria-live="polite" class="aviso" id="ci-aviso" role="status"></p>
+</form>
+<form hidden="" id="f-huespedes" novalidate="">
+<ul class="resumen" id="ci-resumen" style="margin-top: var(--space-xl)"></ul>
+<div id="ci-lista"></div>
+<div class="acts" style="margin-top: var(--space-xl)"><button class="btn btn--pri" id="ci-btn" type="submit">Enviar check-in</button></div>
+<p aria-live="polite" class="aviso" id="ci-aviso2" role="status">Tus datos solo los ve Costa Norte y se usan para el registro de viajeros obligatorio.</p>
+</form>
+</div>
+</section>
+</main>
+<footer class="pie">
+<div class="container">
+<img alt="Costa Norte" height="329" src="../img/logo-blanco.png" width="400"/>
+<p>Costa Norte Surf Center, Av. Francisco Giner de los Ríos 46, San Vicente de la Barquera. <a href="https://wa.me/34609282963">WhatsApp 609 282 963</a></p>
+<ul>
+<li><a href="/privacidad/">Privacidad</a></li>
+<li><a href="/cookies/">Cookies</a></li>
+</ul>
+<a class="firma" href="https://airmate.es" rel="noopener">Web hecha por <img alt="Airmate" height="24" src="../img/airmate.png" width="30"/> Airmate</a>
+</div>
+</footer>
+<script src="../js/comun.js?v=ef668413"></script>
+<script src="../js/checkin.js?v=bb0738b1"></script>
+</body>
+</html>

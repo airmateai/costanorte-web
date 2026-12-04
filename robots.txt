@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /checkin/
+Sitemap: https://www.escueladesurfcostanorte.com/sitemap.xml
