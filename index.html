@@ -57,23 +57,41 @@
 <a class="btn btn--sec" href="apartamentos/">Ver apartamentos</a>
 </div>
 </div>
+<!--navidad-2026-hero--><a class="nav-oferta" href="#navidad" id="navidad-aviso">
+<style>
+.nav-oferta{position:absolute;right:var(--gutter,64px);bottom:72px;z-index:2;display:block;width:min(360px,calc(100% - 48px));background:var(--color-paper);color:var(--color-ink);text-decoration:none;border-radius:6px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);transition:transform .2s}
+.nav-oferta:hover{transform:translateY(-3px)}
+.nav-oferta span{display:block;background:var(--color-accent);color:var(--color-accent-ink);font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:10px 20px}
+.nav-oferta b{display:block;font-family:var(--font-display);font-size:1.7rem;line-height:1.05;padding:16px 20px 4px}
+.nav-oferta i{display:block;font-style:normal;color:var(--color-muted);padding:0 20px 18px}
+.nav-oferta i strong{color:var(--color-ink);font-size:1.35rem}
+@media (max-width:800px){.nav-oferta{position:relative;right:auto;bottom:auto;margin:0 24px 32px;width:auto}}
+</style>
+<span>Oferta de Navidad · hasta Reyes</span>
+<b>Navidades frente al mar</b>
+<i>3 noches desde <strong>270 €</strong> · ver oferta →</i>
+<script>if(new Date()>new Date('2027-01-07T00:00:00'))document.getElementById('navidad-aviso').remove();</script>
+</a><!--/navidad-2026-hero-->
 </section>
 <!--navidad-2026--><section aria-labelledby="h-navidad" class="navidad" id="navidad">
 <style>
-.navidad{background:var(--color-ink);color:var(--color-on-ink)}
-.navidad__in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--space-xl);align-items:center;padding-block:var(--space-xl)}
-.navidad__foto{aspect-ratio:4/3;background:url(img/ola.jpg) 62% 50%/cover;border-radius:4px}
-.navidad__et{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--color-on-ink-muted);margin:0 0 var(--space-sm)}
-.navidad h2{font-family:var(--font-display);font-size:clamp(1.8rem,3.4vw,2.8rem);line-height:1.05;margin:0 0 var(--space-md)}
-.navidad p{color:var(--color-on-ink-muted);max-width:34em;margin:0 0 var(--space-md)}
-.navidad__precio{font-family:var(--font-display);font-size:1.25rem;color:var(--color-on-ink);margin-bottom:var(--space-lg)}
-.navidad__precio b{font-size:2rem}
+.navidad{position:relative;color:#fff;background:#08151d url(img/ola-navidad.jpg) 62% 30%/cover;min-height:620px;display:grid;align-items:center}
+.navidad:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,18,26,.92) 0%,rgba(6,18,26,.75) 45%,rgba(6,18,26,.1) 100%)}
+.navidad__in{position:relative;padding-block:96px}
+.navidad__in>div{max-width:620px}
+.navidad__foto{display:none}
+.navidad__et{display:inline-block;background:var(--color-accent);color:var(--color-accent-ink);font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:8px 14px;margin:0 0 var(--space-lg)}
+.navidad h2{font-family:var(--font-display);font-size:clamp(2.6rem,6vw,5.2rem);line-height:.98;margin:0 0 var(--space-lg)}
+.navidad p{color:rgba(255,255,255,.85);font-size:1.15rem;max-width:32em;margin:0 0 var(--space-md)}
+.navidad__precio{font-family:var(--font-display);font-size:1.4rem;color:#fff;margin:var(--space-lg) 0}
+.navidad__precio b{font-size:clamp(3rem,6vw,4.4rem);line-height:1}
 .navidad .acts{display:flex;flex-wrap:wrap;gap:var(--space-sm)}
-@media (max-width:800px){.navidad__in{grid-template-columns:1fr}.navidad__foto{order:-1}}
+.navidad .btn--pri{min-height:56px;font-size:1.1rem;padding-inline:32px}
+@media (max-width:800px){.navidad:before{background:rgba(6,18,26,.78)}.navidad__in{padding-block:64px}}
 </style>
 <div class="container navidad__in">
 <div>
-<p class="navidad__et">Navidad y Reyes en San Vicente</p>
+<p class="navidad__et">Oferta de Navidad · hasta Reyes</p>
 <h2 id="h-navidad">Navidades frente al mar</h2>
 <p>Tres noches en nuestros apartamentos, a 50 metros de la playa, para hasta 4 personas. Y si te apetece meterte al agua, las clases de surf y el alquiler de material tienen un 20 % de descuento por estar alojado con nosotros.</p>
 <p class="navidad__precio">3 noches desde <b>270 €</b></p>
