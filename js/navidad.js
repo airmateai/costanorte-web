@@ -106,35 +106,6 @@
   (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(function () { setTimeout(capas, 60); });
   var rz; addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(capas, 200); });
 
-  /* ── Música de Navidad: solo suena si el visitante pulsa el botón ──
-     «Jingle Bells on a Music Box», MJvGent (freesound.org/s/546207), CC0. */
-  var TXT = { es: ['Música de Navidad', 'Parar música'], en: ['Christmas music', 'Stop music'],
-              fr: ['Musique de Noël', 'Arrêter la musique'], de: ['Weihnachtsmusik', 'Musik stoppen'],
-              it: ['Musica di Natale', 'Ferma la musica'], nl: ['Kerstmuziek', 'Muziek stoppen'],
-              ar: ['موسيقى عيد الميلاد', 'إيقاف الموسيقى'] };
-  var lg = TXT[(document.documentElement.lang || 'es').slice(0, 2)] || TXT.es;
-  var css2 = document.createElement('style');
-  css2.textContent =
-    '#nv-musica{position:absolute;top:104px;right:var(--gutter,64px);z-index:3;display:inline-flex;align-items:center;gap:10px;' +
-    'padding:10px 16px;border:1px solid rgba(255,255,255,.7);border-radius:6px;background:rgba(6,18,26,.45);color:#fff;' +
-    'font:600 .95rem/1 var(--font-body,sans-serif);cursor:pointer;backdrop-filter:blur(4px)}' +
-    '#nv-musica:hover{background:rgba(6,18,26,.7)}' +
-    '#nv-musica:focus-visible{outline:2px solid #fff;outline-offset:3px}' +
-    '#nv-musica svg{width:18px;height:18px;flex:none}' +
-    '@media (max-width:800px){#nv-musica{top:84px;right:16px;padding:10px}#nv-musica span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}';
-  document.head.appendChild(css2);
-  var bt = document.createElement('button'); bt.type = 'button'; bt.id = 'nv-musica'; bt.setAttribute('aria-pressed', 'false');
-  var icoNota = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg>';
-  var icoPara = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" fill="currentColor"/><rect x="14" y="5" width="4" height="14" fill="currentColor"/></svg>';
-  var pinta = function (on) { bt.innerHTML = (on ? icoPara : icoNota) + '<span>' + lg[on ? 1 : 0] + '</span>'; bt.setAttribute('aria-pressed', on ? 'true' : 'false'); };
-  pinta(false); hero.appendChild(bt);
-  var au = null;
-  bt.addEventListener('click', function () {
-    if (!au) { au = new Audio('/audio/musica-navidad.mp3'); au.loop = true; au.volume = .6; }
-    if (au.paused) { au.play().then(function () { pinta(true); }, function () {}); }
-    else { au.pause(); pinta(false); }
-  });
-
   /* ── 3. Papá Noel en trineo cruzando el vídeo ── */
   if (quieto) return;
   var ink = '#fff';
